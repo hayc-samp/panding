@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Clínica Estética</title>
+ 
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />   
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ─── NAVBAR ─── -->
+  <nav id="navbar">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="#" class="nav-logo">Lumière<span>.</span></a>
+      <button class="navbar-toggler d-lg-none border-0 bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list fs-4" style="color:var(--brown)"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav align-items-lg-center me-4">
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resultados">Resultados</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#agendamento">Contato</a></li>
+        </ul>
+        <a href="#agendamento" class="btn-nav">Agendar</a>
+      </div>
+    </div>
+  </nav>
+ 
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-text">
+      <span class="hero-tag">Clínica Estética Premium</span>
+      <h1 class="hero-title">
+        Realce a sua<br/>
+        <em>beleza natural</em><br/>
+        com precisão
+      </h1>
+      <p class="hero-subtitle">
+        Tratamentos personalizados com tecnologia de ponta e profissionais especializados. Descubra uma nova versão de si mesma.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#agendamento" class="btn-primary-custom">Agendar consulta</a>
+        <a href="#servicos" class="btn-ghost">Ver serviços <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&auto=format&fit=crop&q=80" alt="Clínica Estética" />
+      <div class="hero-badge reveal">
+        <div class="hero-badge-num">98%</div>
+        <div class="hero-badge-txt">satisfação dos<br/>pacientes</div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── SERVIÇOS ─── -->
+  <section id="servicos">
+    <div class="container">
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6">
+          <p class="section-label">Nossos Serviços</p>
+          <h2 class="section-title">Tratamentos pensados<br/>para você</h2>
+        </div>
+        <div class="col-lg-5 offset-lg-1 d-flex align-items-end">
+          <p style="font-size:.9rem;line-height:1.8;color:var(--muted)">
+            Cada procedimento é cuidadosamente planejado por nossa equipe de especialistas, utilizando protocolos internacionais e equipamentos certificados.
+          </p>
+        </div>
+      </div>
+ 
+      <div class="row g-0">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-stars"></i></div>
+            <h4>Toxina Botulínica</h4>
+            <p>Suavização de linhas de expressão com resultados naturais e duradouros, preservando a harmonia do seu rosto.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.1s">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-heart-pulse"></i></div>
+            <h4>Preenchimento Facial</h4>
+            <p>Restauração de volume e definição facial com ácido hialurônico de alta qualidade para resultados imediatos.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.2s">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-droplet-half"></i></div>
+            <h4>Skinbooster</h4>
+            <p>Hidratação profunda da pele com microinjeções de ácido hialurônico, restaurando brilho e elasticidade.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.1s">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-sun"></i></div>
+            <h4>Laser & Fototerapia</h4>
+            <p>Tratamentos a laser para manchas, rejuvenescimento e uniformização do tom da pele com alta eficácia.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.2s">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-flower1"></i></div>
+            <h4>Bioestimuladores</h4>
+            <p>Estímulo à produção natural de colágeno para um rejuvenescimento progressivo e extremamente natural.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.3s">
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-shield-check"></i></div>
+            <h4>Harmonização Facial</h4>
+            <p>Avaliação global do rosto para um planejamento completo, respeitando a identidade e proporcionalidade.</p>
+            <a href="#agendamento" class="service-link">Saiba mais <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── DIFERENCIAIS ─── -->
+  <section id="diferenciais">
+    <div class="container">
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6">
+          <p class="section-label">Por que nos escolher</p>
+          <h2 class="section-title">O que nos torna<br/>diferentes</h2>
+        </div>
+      </div>
+      <div class="diff-grid reveal">
+        <div class="diff-item">
+          <div class="diff-num">01</div>
+          <h4>Equipe especializada</h4>
+          <p>Médicos e fisioterapeutas com formação internacional e mais de 10 anos de experiência clínica.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-num">02</div>
+          <h4>Tecnologia certificada</h4>
+          <p>Equipamentos com registro ANVISA, protocolos validados pela literatura científica internacional.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-num">03</div>
+          <h4>Avaliação personalizada</h4>
+          <p>Cada tratamento é desenhado exclusivamente para você, levando em conta sua fisionomia e objetivos.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-num">04</div>
+          <h4>Ambiente premium</h4>
+          <p>Espaço criado para proporcionar conforto, privacidade e uma experiência verdadeiramente diferenciada.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-num">05</div>
+          <h4>Acompanhamento pós-procedimento</h4>
+          <p>Nossa equipe acompanha cada etapa da sua evolução para garantir os melhores resultados.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-num">06</div>
+          <h4>+2.000 pacientes atendidos</h4>
+          <p>Uma trajetória sólida de resultados e a confiança de milhares de mulheres que transformaram sua autoestima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── RESULTADOS ─── -->
+  <section id="resultados">
+    <div class="container">
+      <div class="row mb-5 reveal">
+        <div class="col-lg-5">
+          <p class="section-label">Resultados Reais</p>
+          <h2 class="section-title">Transformações que<br/>falam por si</h2>
+        </div>
+        <div class="col-lg-5 offset-lg-1 d-flex align-items-end">
+          <p style="font-size:.9rem;line-height:1.8;color:var(--muted)">
+            Veja os resultados de quem confiou no nosso trabalho. Cada caso é único e tratado com o máximo de cuidado e atenção.
+          </p>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="result-card">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&auto=format&fit=crop&q=80" alt="Resultado 1" />
+            <div class="result-overlay"><span class="result-label">Harmonização Facial</span></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.1s">
+          <div class="result-card">
+            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&auto=format&fit=crop&q=80" alt="Resultado 2" />
+            <div class="result-overlay"><span class="result-label">Bioestimulador</span></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.2s">
+          <div class="result-card">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&auto=format&fit=crop&q=80" alt="Resultado 3" />
+            <div class="result-overlay"><span class="result-label">Tratamento Facial</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── DEPOIMENTOS ─── -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="row mb-5 reveal">
+        <div class="col-lg-5">
+          <p class="section-label">Depoimentos</p>
+          <h2 class="section-title" style="color:var(--white)">O que dizem<br/>nossas pacientes</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="depo-card">
+            <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p class="depo-text">A experiência foi incrível do início ao fim. Saí com um resultado completamente natural, exatamente o que eu queria. Me sinto muito mais confiante.</p>
+            <div class="depo-author">
+              <div class="depo-avatar">A</div>
+              <div>
+                <div class="depo-name">Ana Carolina</div>
+                <div class="depo-proc">Harmonização Facial</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.1s">
+          <div class="depo-card">
+            <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p class="depo-text">Profissionalismo impecável e ambiente maravilhoso. O tratamento com laser superou minhas expectativas. Já indiquei para todas as amigas!</p>
+            <div class="depo-author">
+              <div class="depo-avatar">M</div>
+              <div>
+                <div class="depo-name">Mariana Silva</div>
+                <div class="depo-proc">Fototerapia a Laser</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" style="transition-delay:.2s">
+          <div class="depo-card">
+            <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p class="depo-text">Depois do skinbooster minha pele ficou completamente transformada. A dra. explicou cada etapa e me deixou muito segura durante todo o processo.</p>
+            <div class="depo-author">
+              <div class="depo-avatar">R</div>
+              <div>
+                <div class="depo-name">Renata Oliveira</div>
+                <div class="depo-proc">Skinbooster</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── AGENDAMENTO ─── -->
+  <section id="agendamento">
+    <div class="container">
+      <div class="row">
+        <!-- Form -->
+        <div class="col-lg-6 reveal">
+          <p class="section-label">Agende sua consulta</p>
+          <h2 class="section-title mb-5">Dê o primeiro passo<br/>para se transformar</h2>
+          <div id="booking-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nome completo</label>
+                <input type="text" class="form-control" placeholder="Seu nome" id="f-nome" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Telefone / WhatsApp</label>
+                <input type="tel" class="form-control" placeholder="(11) 99999-9999" id="f-tel" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">E-mail</label>
+                <input type="email" class="form-control" placeholder="seu@email.com" id="f-email" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Procedimento de interesse</label>
+                <select class="form-select" id="f-proc">
+                  <option value="">Selecione...</option>
+                  <option>Toxina Botulínica</option>
+                  <option>Preenchimento Facial</option>
+                  <option>Skinbooster</option>
+                  <option>Laser & Fototerapia</option>
+                  <option>Bioestimuladores</option>
+                  <option>Harmonização Facial</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Data preferida</label>
+                <input type="date" class="form-control" id="f-data" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Mensagem (opcional)</label>
+                <textarea class="form-control" rows="3" placeholder="Conte um pouco sobre você ou tire suas dúvidas..." id="f-msg"></textarea>
+              </div>
+              <div class="col-12 mt-2">
+                <button class="btn-submit" type="button" onclick="submitForm()">
+                  Solicitar Agendamento
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Info -->
+        <div class="col-lg-5 offset-lg-1 reveal" style="transition-delay:.15s">
+          <div class="booking-info">
+            <div class="booking-info-item">
+              <i class="bi bi-geo-alt booking-icon"></i>
+              <div>
+                <div class="booking-info-title">Endereço</div>
+                <div class="booking-info-val">Av. Paulista, 1234 — 14º andar<br/>São Paulo, SP</div>
+              </div>
+            </div>
+            <div class="booking-info-item">
+              <i class="bi bi-clock booking-icon"></i>
+              <div>
+                <div class="booking-info-title">Horário de Atendimento</div>
+                <div class="booking-info-val">Segunda a Sexta: 9h às 19h<br/>Sábados: 9h às 14h</div>
+              </div>
+            </div>
+            <div class="booking-info-item">
+              <i class="bi bi-telephone booking-icon"></i>
+              <div>
+                <div class="booking-info-title">Telefone</div>
+                <div class="booking-info-val">(11) 4002-8922</div>
+              </div>
+            </div>
+            <div class="booking-info-item">
+              <i class="bi bi-instagram booking-icon"></i>
+              <div>
+                <div class="booking-info-title">Instagram</div>
+                <div class="booking-info-val">@lumiere.clinica</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">Lumière<span>.</span></div>
+          <p class="footer-text">Cuidado estético com ética, ciência e amor pela beleza humana. Sua autoestima é a nossa missão.</p>
+          <div class="footer-social">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <div class="footer-title">Serviços</div>
+          <ul class="footer-links">
+            <li><a href="#">Toxina Botulínica</a></li>
+            <li><a href="#">Preenchimento</a></li>
+            <li><a href="#">Skinbooster</a></li>
+            <li><a href="#">Laser</a></li>
+            <li><a href="#">Harmonização</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-title">Clínica</div>
+          <ul class="footer-links">
+            <li><a href="#">Sobre nós</a></li>
+            <li><a href="#">Nossa equipe</a></li>
+            <li><a href="#">Resultados</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <div class="footer-title">Newsletter</div>
+          <p style="font-size:.83rem;color:rgba(255,255,255,.45);margin-bottom:14px;line-height:1.7">Receba dicas de beleza e novidades da clínica.</p>
+          <div class="input-group">
+            <input type="email" class="form-control" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;font-size:.85rem;border-radius:2px 0 0 2px;" placeholder="seu@email.com" />
+            <button style="background:var(--rose);border:none;padding:0 18px;color:#fff;font-size:.85rem;border-radius:0 2px 2px 0">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+        <span>© 2025 Lumière Clínica Estética. Todos os direitos reservados.</span>
+        <span>Desenvolvido com <i class="bi bi-heart-fill" style="color:var(--rose)"></i> em São Paulo</span>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- ─── WhatsApp Float ─── -->
+  <a href="https://wa.me/5511940028922" class="wa-float" target="_blank" title="Fale conosco no WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+ 
+  <!-- ─── Toast ─── -->
+  <div id="toast-wrap">
+    <div class="toast-msg" id="toast">
+      <i class="bi bi-check-circle-fill me-2" style="color:var(--rose)"></i>
+      Solicitação enviada! Entraremos em contato em breve.
+    </div>
+  </div>
+ 
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   <link rel="stylesheet" href="./js/app.js">
+</body>
+</html>
